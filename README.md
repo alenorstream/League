@@ -1,4 +1,4 @@
-# 🏆 Alenor Stream League | Season 2025
+# 🏆 Alenor StreamDash | Season 2025
 ## Yeni Nesil Stream Yönetim Sistemi
 
 > *"One does not simply become a Stream Legend... unless you're on the winning team!"*
